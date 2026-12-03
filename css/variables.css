@@ -1,0 +1,9 @@
+/* Paleta vinho e rosé (sem paleta própria pública) */
+:root {
+  --brand: #6e2438; --brand-strong: #5b1d2e; --brand-deep: #451623; --gold: #f3dfe3; --accent: #c98a9a; --wine: #260b13; --wine-deep: #19070c;
+  --bg-1: #fcf9fa; --bg-2: #f7eff1; --bg-3: #eddde1; --bg-4: #5b1d2e; --bg-5: #4d1927; --bg-6: #451623; --bg-7: #311019;
+  --text: #2a1d21; --text-muted: #5e4c51; --text-on-dark: #fbf8f6; --text-on-dark-muted: #ecd8dd; --line: #efe4e7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
